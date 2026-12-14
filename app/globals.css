@@ -2,6 +2,8 @@
 
 @theme {
   --color-brand: #be1b2c;
+  --color-brand-dark: #8e1421;
+  --color-blush: #fcefef;
   --color-gold: #f9b10b;
   --color-ink: #231f20;
   --color-mist: #f7f4f4;
@@ -10,5 +12,6 @@
 }
 
 html { scroll-behavior: smooth; }
+/* Clears the sticky header when jumping to a section. */
 section { scroll-margin-top: 3.5rem; }
 @media (min-width: 768px) { section { scroll-margin-top: 4rem; } }
