@@ -1,0 +1,14 @@
+@import "tailwindcss";
+
+@theme {
+  --color-brand: #be1b2c;
+  --color-gold: #f9b10b;
+  --color-ink: #231f20;
+  --color-mist: #f7f4f4;
+  --font-sans: "Inter", system-ui, sans-serif;
+  --font-display: "Montserrat", system-ui, sans-serif;
+}
+
+html { scroll-behavior: smooth; }
+section { scroll-margin-top: 3.5rem; }
+@media (min-width: 768px) { section { scroll-margin-top: 4rem; } }
