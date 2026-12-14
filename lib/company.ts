@@ -4,23 +4,27 @@ export const company = {
   regNo: "202501006625 (1608039-D)",
   phone: "019-688 8321",
   phoneHref: "tel:+60196888321",
-  whatsapp:
-    "https://wa.me/60196888321?text=" +
-    encodeURIComponent("Hi Super Airplus, I would like to ask about your air-conditioning service."),
   email: "superairplus@gmail.com",
   address: "No. 82, 82A, 82B, Jalan Sentral 28, Taman Nusa Sentral, 79100 Iskandar Puteri, Johor",
 };
 
+/** WhatsApp chat link with a pre-filled message (the message is translated per language in lib/i18n.ts). */
+export const whatsappHref = (message: string) =>
+  "https://wa.me/60196888321?text=" + encodeURIComponent(message);
+
 export const mapHref =
   "https://www.google.com/maps/search/?api=1&query=" + encodeURIComponent(company.address);
 
+// Titles and descriptions for each service are in lib/i18n.ts, keyed by id.
 export const services = [
-  { title: "Supply and installation", text: "Wall-mounted, ceiling cassette, ceiling duct, floor standing and VRV systems.", image: "/photos/install.jpg" },
-  { title: "Cleaning and maintenance", text: "Routine servicing of indoor and outdoor units to keep cooling efficient.", image: "/photos/cassette.jpg" },
-  { title: "Repair and troubleshooting", text: "Fault finding and repair for residential and commercial units.", image: "/photos/indoor.jpg" },
-  { title: "Air-conditioner wholesale", text: "Supply of units from established brands.", image: "/photos/units.jpg" },
-  { title: "Ventilation and exhaust", text: "Evaporative air coolers and exhaust systems for restaurants and food courts.", image: "/photos/duct2.jpg" },
-];
+  { id: "install", image: "/photos/install.jpg" },
+  { id: "maintenance", image: "/photos/cassette.jpg" },
+  { id: "repair", image: "/photos/indoor.jpg" },
+  { id: "wholesale", image: "/photos/units.jpg" },
+  { id: "ventilation", image: "/photos/duct2.jpg" },
+] as const;
+
+export type ServiceId = (typeof services)[number]["id"];
 
 export const brands = [
   { name: "Daikin", file: "daikin" },

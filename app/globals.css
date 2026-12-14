@@ -7,8 +7,9 @@
   --color-gold: #f9b10b;
   --color-ink: #231f20;
   --color-mist: #f7f4f4;
-  --font-sans: "Inter", system-ui, sans-serif;
-  --font-display: "Montserrat", system-ui, sans-serif;
+  /* Inter and Montserrat have no Chinese glyphs, so Chinese text falls back to the system CJK font. */
+  --font-sans: "Inter", system-ui, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans SC", sans-serif;
+  --font-display: "Montserrat", system-ui, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans SC", sans-serif;
 }
 
 html { scroll-behavior: smooth; }
