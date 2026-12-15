@@ -53,7 +53,7 @@ export default async function Home({ params }: PageProps<"/[lang]">) {
       <header className="sticky top-0 z-20 border-b border-black/5 bg-white/95 backdrop-blur">
         <div className={`${wrap} flex h-14 items-center justify-between gap-3 md:h-16`}>
           <a href="#top" className="flex shrink-0 items-center gap-2" aria-label={t.nav.home}>
-            <Image src="/mark-red.png" alt="" width={46} height={24} priority />
+            <Image src="/mark-gold.png" alt="" width={46} height={24} priority />
             <span className="font-display text-base font-extrabold text-brand max-sm:hidden">SUPER AIRPLUS</span>
           </a>
           <nav aria-label={t.nav.label} className="flex gap-4 text-sm font-semibold sm:gap-6 md:gap-8">
