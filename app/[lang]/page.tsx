@@ -216,6 +216,9 @@ export default async function Home({ params }: PageProps<"/[lang]">) {
               <a href={mapHref} aria-label={t.contact.map} className="flex h-11 w-11 items-center justify-center rounded-full border border-white/25 transition hover:border-gold hover:text-gold">
                 <svg viewBox="0 0 24 24" className={contactIcon}><path d="M12 21s-7-6.2-7-11.5a7 7 0 0114 0C19 14.8 12 21 12 21z" /><circle cx="12" cy="9.5" r="2.5" /></svg>
               </a>
+              <a href={company.facebook} target="_blank" rel="noopener noreferrer" aria-label={t.contact.facebook} className="flex h-11 w-11 items-center justify-center rounded-full border border-white/25 transition hover:border-gold hover:text-gold">
+                <svg viewBox="0 0 24 24" className={contactIcon}><path d="M15 3h-2a4 4 0 00-4 4v3H7v4h2v7h4v-7h2.5l.5-4h-3V7a1 1 0 011-1h2z" /></svg>
+              </a>
             </div>
             <p className="mt-4 text-sm text-white/65">
               <a href={company.phoneHref} className="hover:text-white">{company.phone}</a>

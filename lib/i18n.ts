@@ -61,6 +61,7 @@ const en = {
     call: "Call",
     email: "Email",
     map: "Open address in Google Maps",
+    facebook: "Super Airplus on Facebook",
     whatsapp: "WhatsApp",
   },
 };
@@ -122,6 +123,7 @@ const zh: Dictionary = {
     call: "致电",
     email: "发电邮至",
     map: "在 Google 地图中打开地址",
+    facebook: "Super Airplus 的 Facebook 专页",
     whatsapp: "WhatsApp",
   },
 };

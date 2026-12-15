@@ -5,6 +5,7 @@ export const company = {
   phone: "019-688 8321",
   phoneHref: "tel:+60196888321",
   email: "superairplus@gmail.com",
+  facebook: "https://www.facebook.com/superairplus",
   address: "No. 82, 82A, 82B, Jalan Sentral 28, Taman Nusa Sentral, 79100 Iskandar Puteri, Johor",
 };
 
@@ -17,7 +18,7 @@ export const mapHref =
 
 // Titles and descriptions for each service are in lib/i18n.ts, keyed by id.
 export const services = [
-  { id: "install", image: "/photos/install.jpg" },
+  { id: "install", image: "/photos/install1.jpg" },
   { id: "maintenance", image: "/photos/cassette.jpg" },
   { id: "repair", image: "/photos/indoor.jpg" },
   { id: "wholesale", image: "/photos/units.jpg" },
